@@ -1,0 +1,2 @@
+/* Responsive rules for student pages */
+@media(max-width:650px){.student-top{padding-left:14px;padding-right:14px}.student-nav{padding-left:14px;gap:22px}.student-welcome{padding:20px}}

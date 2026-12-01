@@ -1,0 +1,8 @@
+body[data-admin-page="announcements"] .admin-table table {
+    min-width: 680px
+}
+
+body[data-admin-page="announcements"] .admin-table td:nth-child(1) {
+    min-width: 300px;
+    white-space: normal
+}
